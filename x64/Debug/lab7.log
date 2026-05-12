@@ -1,0 +1,7 @@
+﻿  lab7.cpp
+C:\Users\user\source\repos\lab7\lab7\lab7.cpp(90,17): warning C4244: инициализация: преобразование "__int64" в "int", возможна потеря данных
+C:\Users\user\source\repos\lab7\lab7\lab7.cpp(103,20): warning C4244: инициализация: преобразование "__int64" в "int", возможна потеря данных
+C:\Users\user\source\repos\lab7\lab7\lab7.cpp(104,19): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  main.cpp
+  Создание кода...
+  lab7.vcxproj -> C:\Users\user\source\repos\lab7\x64\Debug\lab7.exe
